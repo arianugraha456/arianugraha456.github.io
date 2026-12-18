@@ -87,7 +87,7 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <div class="badge"><b></b>Open to new opportunities</div>
 <h1>Christian Aria <span>Nugraha</span></h1>
 <p class="role">Data Analyst &amp; Business Intelligence · AI Automation</p>
-<p class="lead">Statistics graduate from Universitas Diponegoro who turns company data into everyday decisions. I build the data stack at GSI Group, from the Odoo ERP migration and a Google BigQuery warehouse to business dashboards and <strong>"Tanya Data"</strong>, an AI assistant that answers business questions straight from the database.</p>
+<p class="lead">Statistics graduate from Universitas Diponegoro (GPA 3.57) leading a team of two as Data Analyst &amp; BI for a multi-brand distribution group. I built the group's sales analytics platform on Google BigQuery, used daily by management, ran the Odoo ERP migration as project owner, and created <strong>"Tanya Data"</strong>, an AI assistant that answers business questions straight from company data.</p>
 <div class="btns"><a class="btn" href="#featured">See my work →</a><a class="btn o" href="#contact">Get in touch</a></div>
 </div>
 <div class="vis">
@@ -117,7 +117,7 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <div class="st"><b>3.57<em> / 4.00</em></b><span>GPA, BSc Statistics (Undip)</span></div>
 <div class="st"><b>575</b><span>TOEFL score (SEU Undip)</span></div>
 <div class="st"><b>Intern<em> → </em>Contract</b><span>Data Analyst &amp; BI at GSI Group</span></div>
-<div class="st"><b>4<em> layers</em></b><span>ERP → Warehouse → Dashboard → AI</span></div>
+<div class="st"><b>5<em> modules</em></b><span>Odoo ERP migration, as project owner</span></div>
 </div></div>
 <div class="mq"><p>Tools I work with every day</p><div class="fade"><div class="track" id="track"></div></div></div>
 
@@ -149,13 +149,14 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <div>
 <span class="pill">GSI Group · Team project</span>
 <h3>Tanya Data &amp; dashboard.gsiindo.id</h3>
-<p>Together with my team, I built an internal dashboard connected through an API to a Google BigQuery database, then linked it to a BigQuery MCP server so managers can read the data and make business decisions just by asking a question.</p>
+<p>An internal web app where non-technical staff ask business questions in plain Indonesian. The system writes and validates the SQL, runs it on BigQuery and answers with real figures plus the query used, so every number is traceable.</p>
 <ul class="chk">
-<li>Business dashboard pulling directly from the BigQuery data warehouse</li>
-<li>"Tanya Data" AI assistant that answers business questions from company data through MCP</li>
-<li>Automated testing with the Kimi API: AI answers are checked against ERP figures, and so far the numbers match</li>
+<li>Fixed reports for each division (management, sales, purchasing, supply chain, finance) with role- and division-level access enforced server-side</li>
+<li>Cost and safety controls: read-only SQL validation, dataset whitelisting, dry-run cost checks, row caps, per-user spend quota and caching</li>
+<li>Connected to a BigQuery MCP server for AI agents, with automated Kimi API tests that check AI answers against ERP figures</li>
+<li>Run as a full project: requirements with each division, build, UAT with real users, rollout and iteration</li>
 </ul>
-<div class="stack"><span>Google BigQuery</span><span>MCP</span><span>REST API</span><span>Looker Studio</span><span>Odoo</span><span>Kimi API</span></div>
+<div class="stack"><span>Python / Flask</span><span>Google BigQuery</span><span>MCP</span><span>LLM API</span><span>Looker Studio</span><span>Odoo</span><span>Kimi API</span></div>
 </div>
 </div>
 </div></section>
@@ -182,7 +183,7 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <section id="analytics"><div class="w">
 <span class="kick">Data analysis</span>
 <h2>What I analyse at GSI Group</h2>
-<p class="sub">At PT Gosyen Solusi Indonesia and CV Global Solusi, I analyse each department's data from Odoo in BigQuery and present it in Looker Studio dashboards, so every team gets the numbers it needs to act on.</p>
+<p class="sub">At PT Gosyen Solusi Indonesia and CV Global Solusi, I own the group's sales performance reporting. Each department's data comes from Odoo into BigQuery and reaches the teams through Looker Studio dashboards built around the decisions they make.</p>
 <div class="anb"><span><b>Flow:</b> Odoo ERP → BigQuery (SQL) → Looker Studio → management decisions</span></div>
 <div class="an rv" id="an"></div>
 </div></section>
@@ -249,7 +250,7 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <section id="experience"><div class="w">
 <span class="kick">Experience</span>
 <h2>Work &amp; leadership</h2>
-<p class="sub">From leading in my student association to building a company's data systems.</p>
+<p class="sub">From official statistics at BPS and leading teams of 13 and 45 people, to running a company's data function.</p>
 <div class="tl rv">
 <div class="job now"><div class="jh"><h3>Data Analyst &amp; Business Intelligence</h3><span class="when">Nov 2025 — Present</span></div>
 <p class="co">PT Gosyen Solusi Indonesia &amp; CV Global Solusi (GSI Group) · Semarang</p>
@@ -257,21 +258,39 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <div class="pr on"><b>Contract</b><span>May 2026 — Present</span></div>
 <div class="pr"><b>Intern · 6 months</b><span>Nov 2025 — Apr 2026</span></div>
 </div>
-<p class="jsum">Joined as an intern and was offered a contract after six months. I own the company's data flow end to end: from the ERP, through the BigQuery warehouse, to the dashboards and AI tools that management uses every day.</p>
+<p class="jsum">Joined as an intern and was offered a contract after six months. Lead a team of two (one analyst, one intern) and serve as the main contact for analytics requests from sales, purchasing, supply chain and finance.</p>
 <ul>
-<li>Helped migrate the company's ERP from Accurate to Odoo, including data mapping and post-migration checks</li>
-<li>Analyse sales, inventory, purchasing and finance data and report it through Looker Studio dashboards</li>
-<li>Co-built the internal data platform and the "Tanya Data" AI assistant with the team</li>
-<li>Develop business applications, including an ERP and a point-of-sale (POS) system</li>
-<li>Automate reporting, ERP-to-BigQuery data sync and business alerts</li>
+<li>Assign incoming requests, review the team's SQL and output before release, and coach the intern to run recurring reports independently</li>
+<li>Own the group's sales performance reporting on BigQuery and Looker Studio, reconciled to the source system with documented metric definitions</li>
+<li>Project owner for the Accurate-to-Odoo migration across five modules: scoping, data mapping, reconciliation, UAT, go-live and Odoo Studio workflows</li>
+<li>Built Tanya Data, automated reporting and alerts, and business applications including an ERP and a POS system</li>
+<li>Ran web scraping projects to map potential market segments for business development</li>
 </ul>
 <div class="jl"><a href="#analytics">What I analyse →</a><a href="#featured">Tanya Data →</a><a href="#projects">Systems &amp; automation →</a></div></div>
-<div class="job"><div class="jh"><h3>Cadre &amp; Board Member — HIMASTA UNDIP</h3><span class="when">2022 — 2026</span></div>
-<p class="co">Statistics Student Association, Universitas Diponegoro</p>
+<div class="job"><div class="jh"><h3>Data Analyst Intern, Publication Division</h3><span class="when">Jan 2025 — Feb 2025</span></div>
+<p class="co">Badan Pusat Statistik (BPS) Kota Pekalongan</p>
 <ul>
-<li>Held a leadership role in the association's cadre programme</li>
-<li>Completed LKMM (student management training) and PKM (student creativity programme) training</li>
-<li>Took part in Faculty of Science and Mathematics research activities and scholarship-sharing sessions</li>
+<li>Processed and cleaned social, economic and demographic data used in official government publications</li>
+<li>Ran validation and consistency checks with senior statisticians before release</li>
+<li>Worked to a national statistical body's standards: accuracy, documentation and defensible methodology</li>
+</ul></div>
+<div class="job"><div class="jh"><h3>Village Coordinator, KKN Undip</h3><span class="when">Jul 2025 — Aug 2025</span></div>
+<p class="co">Blacanan Village, Pekalongan · Leadership</p>
+<ul>
+<li>Coordinated a cross-disciplinary team of 45 students running programs in literacy, education, health, environment and local MSME development</li>
+<li>Owned the timeline, work allocation and coordination with village officials and residents</li>
+<li>Facilitated workshops for local business owners on product innovation, digital marketing and financial literacy</li>
+</ul></div>
+<div class="job"><div class="jh"><h3>Head of Cadre &amp; Student Resource Development</h3><span class="when">Feb 2023 — Feb 2024</span></div>
+<p class="co">HIMASTA Undip (Statistics Student Association) · Leadership</p>
+<ul>
+<li>Led a team of 13 to design and run a multi-stage student development program, from curriculum design to evaluation</li>
+<li>Division recognized as the Best K&amp;PSDM Division in the Faculty of Science and Mathematics (2024)</li>
+</ul></div>
+<div class="job"><div class="jh"><h3>Public Relations Staff (Internship)</h3><span class="when">Oct 2022 — Dec 2022</span></div>
+<p class="co">BEM FSM Undip</p>
+<ul>
+<li>Built and managed external and media partnerships with defined performance targets and periodic evaluation</li>
 </ul></div>
 </div>
 </div></section>
@@ -335,7 +354,7 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 .meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
 .meta span{background:var(--tealt);border-radius:14px;padding:12px 14px;font-size:13px;color:var(--mute)}
 .meta b{display:block;font-family:"Plus Jakarta Sans";font-size:22px;color:var(--teal)}
-.ach{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 18px}
+.ach{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .ach li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
 .ach li::before{content:"";flex:none;width:10px;height:10px;border-radius:3px;background:var(--plum);margin-top:7px}
 @media(max-width:920px){.ed{grid-template-columns:minmax(0,1fr)}.gimg{max-width:440px}}
@@ -344,7 +363,7 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <section id="education"><div class="w">
 <span class="kick">Education</span>
 <h2>Education &amp; achievements</h2>
-<p class="sub">A statistics foundation from Universitas Diponegoro, strengthened by student leadership.</p>
+<p class="sub">A statistics foundation from Universitas Diponegoro, with applied projects in forecasting, machine learning and finance.</p>
 <div class="ed rv">
 <div class="gimg"><img src="img/grad.svg" alt="Illustration of a graduation cap over a normal distribution curve" width="420" height="300" loading="lazy"></div>
 <div class="ec">
@@ -352,17 +371,20 @@ nav .w{display:flex;align-items:center;gap:24px;height:66px}
 <span class="lbl">2022 — 2026 · Graduated 30 July 2026</span>
 <h3>BSc in Statistics, Universitas Diponegoro</h3>
 <p class="m">Faculty of Science and Mathematics, Semarang</p>
+<p class="m" style="margin-top:10px;font-size:14.5px"><b>Coursework:</b> Forecasting Methods, Regression Analysis, Econometrics, Statistical Computing, Optimization Methods, Sample Survey Methods, Portfolio Optimization, Spatial Statistics, Financial &amp; Insurance Mathematics, Management Information Systems, Consulting.</p>
 <div class="meta"><span><b>3.57</b>GPA out of 4.00</span><span><b>575</b>TOEFL</span><span><b>2</b>Indonesian &amp; English</span></div>
 </div>
 <div class="card">
-<span class="lbl">Listed on my Diploma Supplement (SKPI)</span>
+<span class="lbl">Selected academic projects</span>
 <ul class="ach">
-<li>Cadre leadership role, HIMASTA UNDIP</li>
-<li>LKMM student management training</li>
-<li>Student Creativity Programme (PKM) training</li>
-<li>Faculty research activities</li>
-<li>Scholarship information sharing</li>
+<li>Forecasting the effect of the Fed rate and elections on a high-risk, high-return market</li>
+<li>K-Means clustering of Central Java districts by micro and small industry performance</li>
+<li>Multiple regression of health, schooling, spending and unemployment on the Human Development Index</li>
+<li>Panel data analysis of poverty, income and sanitation on years of schooling</li>
+<li>Bond portfolio optimization from financial-ratio clustering of Kompas100 issuers</li>
+<li>Stacking ensemble (SVM, Random Forest, AdaBoost) with SMOTE for HDI classification across Java</li>
 </ul>
+<p class="m" style="margin-top:14px;font-size:14px"><b>Certifications &amp; training:</b> TOEFL 575 (2026) · ISNPINSA 14th International Seminar (2024) · Student Management Training, Basic (2023) and Pre-Basic (2022)</p>
 </div>
 </div>
 </div>
@@ -396,10 +418,10 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <script>
 {
-const T=["Odoo ERP","Google BigQuery","Looker Studio","MCP","SQL","Python","PostgreSQL","Excel","Claude","Kimi API","Node.js","Accurate","Dashboards","AI Agents","Statistics"];
+const T=["Odoo ERP","Google BigQuery","Looker Studio","SQL","Python","Flask","MCP","R","SPSS","PostgreSQL","Excel","Claude","Git","Accurate","AI Agents","Forecasting"];
 document.getElementById('track').innerHTML=[...T,...T].map(t=>`<span>${t}</span>`).join('');
 const P=[
-{img:"erp",t:"ERP migration",h:"Accurate → Odoo migration",d:"Moved the company onto Odoo ERP as its single source of truth.",f:["Mapped master data and transaction history","Post-migration balance and report checks","Helped teams adapt daily work to Odoo"],c:["Odoo","Accurate","Data migration"]},
+{img:"erp",t:"ERP migration · Project owner",h:"Accurate → Odoo migration",d:"End-to-end migration across five modules: CRM, inventory, sales, purchasing and accounting.",f:["Data mapping, cleansing and structural transformation","Full reconciliation of balances before cutover, structured UAT","Odoo Studio workflows and access control that cut manual work"],c:["Odoo","Accurate","Data migration"]},
 {img:"minierp",t:"ERP development",h:"ERP system",d:"An ERP built from scratch covering the full quote-to-cash flow on PostgreSQL.",f:["CRM, quotation and sales order","Work order for production or service","Invoice, payment and inventory in one flow"],c:["PostgreSQL","ERP","Full-stack"]},
 {img:"pos",t:"POS development",h:"Point of sale (POS) system",d:"A cashier application for recording sales at the counter.",f:["Product catalogue and cart","Checkout, payment and receipts","Sales data ready for reporting"],c:["POS","Full-stack","Sales data"]},
 {img:"report",t:"Automation",h:"Automated reporting",d:"Reports that build and send themselves, so nobody compiles spreadsheets by hand.",f:["Scheduled daily, weekly and monthly reports from BigQuery","Sales, stock and finance summaries for managers","Same numbers as the dashboards, every time"],c:["BigQuery","SQL","Scheduling"]},
@@ -413,17 +435,17 @@ i:'<rect width="58" height="58" rx="16" fill="#017E84"/><path d="M29 14l14 7v16l
 p:'<rect width="58" height="58" rx="16" fill="#8f6a86"/><path d="M15 17h5l4 18h17l4-12H22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="41" r="3" fill="#fff"/><circle cx="39" cy="41" r="3" fill="#fff"/>',
 f:'<rect width="58" height="58" rx="16" fill="#00A09D"/><circle cx="29" cy="29" r="13" fill="none" stroke="#fff" stroke-width="3"/><path d="M29 16v13h13" fill="none" stroke="#fff" stroke-width="3"/><path d="M29 29l-9 9" stroke="#9fe3e1" stroke-width="3"/>'};
 const A=[
-{i:'s',h:"Sales",u:"Sales & management team",m:["Revenue and sales-order trends: daily, monthly, year-on-year","Sales by branch, product, customer and salesperson","Quotation-to-order conversion rate","Top and slow-moving products and customers","Achievement against sales targets"],d:"Which branches, products and customers to push, and where sales are falling behind target.",l:["Sales performance dashboard","Target vs actual"]},
-{i:'i',h:"Inventory & warehouse",u:"Warehouse & operations team",m:["Stock levels and stock value per warehouse","Stock turnover and days of inventory","Slow-moving and dead stock","Stock in vs stock out movements","Items approaching minimum stock"],d:"What to restock, what to clear out, and how much cash is tied up in stock.",l:["Stock monitoring dashboard","Stock movement"]},
-{i:'p',h:"Purchasing",u:"Purchasing team",m:["Purchase spending by supplier and category","Purchase-price changes over time","Supplier lead time and on-time delivery","Open purchase orders and pending receipts"],d:"Which suppliers to keep or renegotiate, and when to order so stock never runs out.",l:["Purchasing dashboard","Supplier performance"]},
-{i:'f',h:"Finance",u:"Finance team & directors",m:["Gross profit and margin by product and branch","Accounts receivable ageing and overdue invoices","Customer payment behaviour","Accounts payable due to suppliers","Monthly revenue vs cost summary"],d:"Which products truly make money, which customers to chase for payment, and the cash position for the month ahead.",l:["Profitability dashboard","AR ageing"]}
+{i:'s',h:"Sales & targets",u:"Sales team & management",m:["Revenue, gross profit, margin and volume by branch, salesperson, customer, brand, category and channel","Target vs achievement measured against elapsed-period pacing instead of a flat 100%","Channel monitoring for distribution: month-to-date vs target, three-year trend, top customers and brands","Several years of invoice-line level transaction data"],d:"Mid-year achievement is read against where sales should be by that date, ending a recurring misreading in monthly reviews.",l:["Sales performance","Target pacing"]},
+{i:'f',h:"Profitability & customers",u:"Directors & sales leads",m:["Profit-ranked customer Pareto with cumulative contribution","Every transaction classified as loss, breakeven, thin margin or healthy","Drill-down to the SKUs, customers, branches and reps behind each margin","Sent to each division daily"],d:"Shows how few accounts carry most of the profit, and where coverage effort is misallocated.",l:["Customer Pareto","Profitability breakdown"]},
+{i:'i',h:"Inventory & replenishment",u:"Supply chain & warehouse",m:["Per-SKU sell-out rate, days of cover and reorder point","Suggested order quantity and 90-day trend classification","Product aging by category and warehouse to spot slow-moving stock","Stock forecasting for demand planning"],d:"What to reorder and how much, reducing both stockout and overstock.",l:["Replenishment","Product aging"]},
+{i:'p',h:"Receivables & purchasing",u:"Finance & purchasing",m:["Value-weighted days-to-collect, overdue AR and DSO","Drill-down by salesperson, branch and customer","Purchasing by supplier: spend, price changes and lead time","Every headline figure reconciled line by line to existing reporting"],d:"Which accounts tie up cash, and one agreed definition for every number across divisions.",l:["Receivables & DSO","Supplier analysis"]}
 ];
 document.getElementById('an').innerHTML=A.map(a=>`<article class="ac"><div class="ah"><svg viewBox="0 0 58 58" aria-hidden="true">${ai[a.i]}</svg><div><h3>${a.h}</h3><small>Used by: ${a.u}</small></div></div><h4>What I analyse</h4><ul>${a.m.map(x=>`<li>${x}</li>`).join('')}</ul><div class="dec"><b>Decisions it supports:</b> ${a.d}</div><div class="lk">${a.l.map(x=>`<span>Looker Studio · ${x}</span>`).join('')}</div></article>`).join('');
 const gi={d:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',a:'<path d="M12 3l1.8 4.7L18.5 9.5 13.8 11.3 12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/>',s:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>'};
 const S=[
-{i:'d',h:"Data & Analytics",x:[["Statistics & data analysis",90],["SQL / Google BigQuery",85],["Looker Studio dashboards",85],["Advanced Excel",85],["Python (pandas, openpyxl)",75]]},
-{i:'a',h:"AI & Automation",x:[["AI for analysis & decisions",90],["AI agents & MCP",85],["AI workflow automation",85],["Claude (Artifacts, agentic)",85],["LLM API integration",70]]},
-{i:'s',h:"Systems & Business",x:[["Odoo ERP",80],["Quote-to-cash processes",75],["Accurate",70],["PostgreSQL",65],["Node.js (doc automation)",60]]}
+{i:'d',h:"Data & Analytics",x:[["SQL (Google BigQuery, MySQL)",90],["Statistics, forecasting & regression",90],["Looker Studio & data storytelling",85],["Python (pandas, statistical modelling)",80],["R, SPSS, Minitab",75],["Web scraping",70]]},
+{i:'a',h:"AI & Automation",x:[["AI for analysis & decisions",90],["AI agents & MCP",85],["LLM API integration (Claude, Kimi)",80],["Report & workflow automation",85],["Python / Flask apps",75]]},
+{i:'s',h:"Systems & Ways of working",x:[["Odoo ERP (incl. Odoo Studio)",85],["Requirements, UAT & project ownership",85],["Team leadership & mentoring",80],["PostgreSQL",70],["Git & VS Code",70]]}
 ];
 document.getElementById('sk').innerHTML=S.map(g=>`<div class="grp"><div class="gi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${gi[g.i]}</svg></div><h3>${g.h}</h3>${g.x.map(([n,v])=>`<div class="sb"><div>${n}</div><s><b data-w="${v}"></b></s></div>`).join('')}</div>`).join('');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.15});
