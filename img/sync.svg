@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="480" height="280" fill="#f6f2f5"/>
+<circle cx="40" cy="30" r="90" fill="#efe4ec"/>
+<g font-size="12" font-weight="700" text-anchor="middle">
+<rect x="40" y="96" width="110" height="88" rx="18" fill="#714B67"/><text x="95" y="146" fill="#fff">Odoo ERP</text>
+<rect x="330" y="96" width="110" height="88" rx="18" fill="#017E84"/><text x="385" y="146" fill="#fff">BigQuery</text>
+</g>
+<circle cx="240" cy="140" r="46" fill="#fff" stroke="#e5dbe2" stroke-width="2"/>
+<path d="M216 132a26 26 0 0 1 44-10l4 4M264 116v10h-10M264 148a26 26 0 0 1-44 10l-4-4M216 164v-10h10" fill="none" stroke="#00A09D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 140h40M290 140h40" stroke="#b49aac" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/>
+<g font-size="10.5" fill="#6b5b67" text-anchor="middle"><text x="240" y="214">Scheduled sync</text></g>
+<g font-size="10" font-weight="600">
+<rect x="166" y="228" width="148" height="24" rx="12" fill="#e3f3f3"/><text x="240" y="244" fill="#017E84" text-anchor="middle">✓ Data quality checks</text>
+</g>
+<g fill="#fff" opacity=".9"><rect x="56" y="200" width="78" height="8" rx="4"/><rect x="346" y="200" width="78" height="8" rx="4"/></g>
+</svg>

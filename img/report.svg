@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="480" height="280" fill="#e6f4f4"/>
+<circle cx="440" cy="250" r="100" fill="#d4ecec"/>
+<!-- clock -->
+<circle cx="86" cy="140" r="46" fill="#fff" stroke="#b9dede" stroke-width="2"/>
+<path d="M86 112v28l18 12" stroke="#714B67" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="86" y="206" font-size="11" font-weight="700" fill="#0b4d50" text-anchor="middle">Every morning</text>
+<path d="M142 140h40" stroke="#017E84" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/><path d="M178 132l9 8-9 8" fill="none" stroke="#017E84" stroke-width="3" stroke-linecap="round"/>
+<!-- report doc -->
+<rect x="200" y="44" width="160" height="196" rx="12" fill="#fff" stroke="#c9e3e3"/>
+<rect x="200" y="44" width="160" height="34" rx="12" fill="#714B67"/><rect x="200" y="62" width="160" height="16" fill="#714B67"/>
+<text x="214" y="66" font-size="11" font-weight="700" fill="#fff">Daily sales report</text>
+<g><rect x="214" y="92" width="62" height="38" rx="8" fill="#f6f2f5"/><rect x="284" y="92" width="62" height="38" rx="8" fill="#e3f3f3"/></g>
+<g fill="#cdbcc8"><rect x="222" y="102" width="30" height="5" rx="2.5"/><rect x="292" y="102" width="30" height="5" rx="2.5"/></g>
+<g fill="#714B67"><rect x="222" y="114" width="42" height="8" rx="4"/></g><g fill="#017E84"><rect x="292" y="114" width="42" height="8" rx="4"/></g>
+<g fill="#00A09D"><rect x="222" y="190" width="14" height="30" rx="3"/><rect x="242" y="176" width="14" height="44" rx="3"/><rect x="262" y="182" width="14" height="38" rx="3"/><rect x="282" y="164" width="14" height="56" rx="3" fill="#714B67"/><rect x="302" y="170" width="14" height="50" rx="3"/><rect x="322" y="156" width="14" height="64" rx="3" fill="#714B67"/></g>
+<g fill="#ece5ea"><rect x="214" y="140" width="132" height="5" rx="2.5"/><rect x="214" y="150" width="100" height="5" rx="2.5"/></g>
+<!-- send -->
+<path d="M368 140h22" stroke="#017E84" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(396 112)"><rect width="56" height="56" rx="16" fill="#017E84"/><path d="M14 30l28-12-10 28-5-11z" fill="#fff"/></g>
+<text x="424" y="190" font-size="11" font-weight="700" fill="#0b4d50" text-anchor="middle">Sent to</text>
+<text x="424" y="204" font-size="11" font-weight="700" fill="#0b4d50" text-anchor="middle">managers</text>
+</svg>

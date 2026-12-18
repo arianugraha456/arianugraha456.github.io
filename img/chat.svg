@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><filter id="s" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1c0a17" flood-opacity=".4"/></filter></defs>
+<g filter="url(#s)"><rect x="12" y="12" width="336" height="276" rx="18" fill="#fff"/></g>
+<rect x="12" y="12" width="336" height="52" rx="18" fill="#017E84"/><rect x="12" y="46" width="336" height="18" fill="#017E84"/>
+<circle cx="42" cy="38" r="14" fill="#fff" fill-opacity=".2"/>
+<path d="M42 28l2.6 6.4 6.4 2.6-6.4 2.6L42 46l-2.6-6.4L33 37l6.4-2.6z" fill="#fff"/>
+<text x="64" y="35" font-size="13" font-weight="700" fill="#fff">Tanya Data</text>
+<text x="64" y="50" font-size="10" fill="#fff" opacity=".8">AI assistant · BigQuery MCP</text>
+<rect x="128" y="80" width="204" height="44" rx="14" fill="#714B67"/>
+<text x="142" y="98" font-size="11" fill="#fff">What were total sales this</text>
+<text x="142" y="114" font-size="11" fill="#fff">month by branch?</text>
+<rect x="28" y="138" width="250" height="118" rx="14" fill="#f2f8f8"/>
+<text x="42" y="158" font-size="11" fill="#0b4d50">Here are this month's sales:</text>
+<g font-size="10.5" fill="#2b1f29">
+<line x1="42" y1="168" x2="264" y2="168" stroke="#d6e9e9"/>
+<text x="42" y="184">Semarang</text><text x="264" y="184" text-anchor="end" font-weight="600">Rp 412M</text>
+<text x="42" y="202">Jakarta</text><text x="264" y="202" text-anchor="end" font-weight="600">Rp 338M</text>
+<text x="42" y="220">Surabaya</text><text x="264" y="220" text-anchor="end" font-weight="600">Rp 264M</text>
+</g>
+<rect x="42" y="230" width="124" height="18" rx="9" fill="#017E84"/>
+<text x="52" y="243" font-size="9.5" font-weight="600" fill="#fff">✓ Matches ERP figures</text>
+<rect x="28" y="264" width="304" height="0" />
+<text x="340" y="280" font-size="8.5" fill="#a5949f" text-anchor="end">Illustrative example</text>
+</svg>
